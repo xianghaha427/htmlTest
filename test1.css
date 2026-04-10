@@ -1,0 +1,148 @@
+h1 {
+    color: rgb(25, 25, 114);
+}
+.style1{ 
+    color: aquamarine;
+}
+
+.style2{ 
+    color: rgb(14, 28, 23);
+}
+
+#Style1{
+    color: blueviolet;
+}
+
+/* 通用选择器 */
+* {
+    font-family: 'KaiTi';
+}
+
+/* 子元素选择器 */
+/* 只有在father标签下同时使用son才会显示对应的颜色 */
+.father > .son {
+ color: blanchedalmond;
+}
+
+/* 后代元素选择器 */
+/* 子元素选择器优先级高于后代元素选择器 */
+.father .grandson {
+    color: blueviolet;
+}
+
+/* 相邻元素选择器 */
+h3+p {
+ color: aquamarine;
+}
+
+/* 伪类选择器 */
+#element:hover {
+    background-color: aquamarine;
+}
+
+/* 里面展示常用的元素 */
+.properties {
+
+    color: aliceblue;
+    background-color: rgb(49, 121, 184);
+    width: 100px;
+    height: 100px;
+    display: inline; /* 可以将选择的部分在行内元素,块级元素,行内块元素之间转换 */
+}
+
+/* 块级元素的高度和宽度可以改变 */
+.block {
+    background-color: aqua;
+    width: 100px;
+    height: 300px;
+}
+/* 行内元素宽度和宽度都不可以改变 */
+.inline {
+    background-color: aqua;
+    width: 100px;
+    height: 300px;
+}
+
+/* 盒子模型 */
+/* 四个方向遵循的是一个顺时针的顺序 */
+/* img是行内块元素,margin没用 */
+.boxDemo {
+    width: 200px;
+    height: 200px;
+    padding: 50px 50px 50px;
+    border: 100px;
+    border: solid;
+    border-color: aquamarine;
+    display: block;
+    margin: 0 auto;
+}
+
+/* 浮动 */
+/* 要使用overflow来防止坍塌的影响;即父类块级元素的大小小于浮动的元素的大小 */
+.father1 {
+    background-color: blueviolet;
+    overflow: hidden;
+}
+
+/* 左浮动 */
+.leftSon {
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    float: left;
+}
+.rightSon {
+    color: red;
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    float: right;
+}
+
+/* 相对定位 */
+.box1 {
+    background-color: blueviolet;
+    height: 350px;
+}
+
+.box-normal {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+
+/* 相对定位要使用position: relative;来定义;可以通过left,right等来定位位置;
+但是还是没有脱离文档流,是在原本在文档流中占有的位置开始偏移;
+就算设置定位到其他位置,仍然占有空间,添加其他元素时,还是会在它后面排列;而不是占有这个空间 */
+.box-relative {
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    position: relative;
+    left: 150px;
+    top: 70px;
+}
+
+/* 绝对定位 */
+.box2 {
+    background-color: rgb(173, 130, 213);
+    height: 350px;
+}
+
+.box-absolute {
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    position: absolute;
+    left: 160px;
+}
+
+/* 固定定位 */
+.fixed-box {
+    background-color: aquamarine;
+    width: 200px;
+    height: 200px;
+    position: fixed;
+    top: 300px;
+    right: 0px;
+}

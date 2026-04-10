@@ -1,0 +1,62 @@
+.center {
+    display: flex;
+    align-items: center;  /* 垂直居中 */
+    justify-content: center; /* 水平居中 */
+}
+
+.bt {
+    display: flex;
+    position: relative;
+    left: 70%;
+    background-color: aqua;
+}
+
+th,td {
+    text-align: center;
+    border: 2px solid black;
+    padding: 8px;
+}
+
+th {
+    background-color: darkgray;
+}
+
+table {
+    width: 50%;
+    border-collapse: collapse;/* 将表格合并 */
+    margin: 20px;
+}
+
+button {
+    margin-left: 10px;
+}
+
+.box1 {
+    width: 2rem;
+    height: 2rem;
+    background-color: aqua;
+}
+
+body {
+    font-size: 15px;
+}
+
+.container {
+    background-color: blueviolet;
+    display: flex;
+    height: 5rem;
+    /* 排列顺序 */
+    flex-direction: row-reverse;
+    /* 换行规则,默认是不换行 */
+    flex-wrap: wrap;
+    /* 设置横向中心对称 */
+    justify-content: center;
+    /* 设置竖向中心对称 */
+    align-content: center;
+}
+
+.item {
+    width:3rem;
+    height: 2rem;
+    font-size: 1rem;
+}

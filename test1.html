@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HtmlTest1</title>
+    <!--rel="stylesheet" 表示这是一个 CSS 样式表  导入css -->
+    <!--  导入css   -->
+    <link rel="stylesheet" href="./test1.css" />
+    <!-- 导入js -->
+     <!-- <script src="test1.js"></script> -->
+    <script>
+      console.log("hello,head;内联样式")
+    </script>
+    <!-- 外联样式优于内联样式 -->
+  </head>
+  <!-- 块级元素：一行一行排列，可设置尺寸
+行内元素：随内容排布，不可直接设置尺寸
+行内块元素：行内排列 + 可设置尺寸 -->
+  <body>
+    <h1>这是h1(标题)</h1>
+    <p>
+      这是p(段落)<b>字体加粗</b>,<i>斜体</i>,<u>下划线</u>,<s>删除线</s>
+    </p>
+
+    <ul>
+      <li>无序1</li>
+      <li>无序2</li>
+      <li>无序3</li>
+    </ul>
+
+    <ol>
+      <li>有序1</li>
+      <li>有序2</li>
+      <li>有序3</li>
+    </ol>
+
+    table row<br />
+    table data<br />
+    table head
+    <table border="1">
+      <tr>
+        <th>head:1</th>
+        <th>head:2</th>
+        <th>head:3</th>
+      </tr>
+      <tr>
+        <td>data:1</td>
+        <td>data:2</td>
+        <td>data:3</td>
+      </tr>
+    </table>
+
+    <a href="https://www.xianghaha.site/" target="_blank" class="style1">这是我的博客</a>
+    <br />换行
+
+    <img src="image/2.jpg" alt="这是图片" width="200" height="200" />
+    alt是当图片显示异常时显示的提示信息
+
+    <hr />
+    横线换行
+
+    <div class="nav">
+      <h1 id="Style1">biaoti</h1>
+      <a href="https://www.xianghaha.site/" target="_blank">博客</a>
+      <a href="https://www.xianghaha.site/" target="_blank">博客</a>
+      <a href="https://www.xianghaha.site/" target="_blank">博客</a>
+      <a href="https://www.xianghaha.site/" target="_blank">博客</a>
+    </div>
+    <div id="bod">
+      <p>1</p>
+      <p>2</p>
+      <p>3</p>
+      <p>4</p>
+    </div>
+
+    <span>span</span>
+    <span>span</span>
+    <span>span</span>
+    <hr />
+    <span>lianjie
+      <a href="#">boke</a>
+    </span>
+
+    <form action="#">
+      这个action是发送给后端的api,要填相应的api
+      <label>placeholder表示框中提示信息:</label
+      ><input type="text" placeholder="输入信息" /><br />
+      <label>value表示帮助输入的信息:</label
+      ><input type="text" value="输入信息" /><br />
+      <label>性别:</label>需要使用相同的name属性才能实现单选效果
+      <input type="radio" name="gender" />男
+      <input type="radio" name="gender" />女
+      <hr />
+
+      <label>爱好:</label>
+      <input type="checkbox" name="hobby" />羽毛球
+      <input type="checkbox" name="hobby" />篮球
+      <input type="checkbox" name="hobby" />网球
+
+      <br />
+      <input type="submit" value="提交全部信息" /> 用value来设置按钮的显示
+    </form>
+
+    <br />
+    <div class="father">
+      <p class="son">这是一个子元素选择器</p>
+      <p>这是一个子元素选择器</p>
+      <p class="grandson">这是一个后代元素选择器</p>
+      <div>
+        <p class="grandson">这是一个后代元素选择器</p>
+      </div>
+    </div>
+    <p class="son">
+      并不会显示对应的颜色,因为不是父类的子类;<br />这个son类选择器只有在father之下才有作用
+    </p>
+    <p class="grandson">
+      并不会显示对应的颜色,因为不是父类的子类;这个grandson类选择器只有在father之下才有作用
+    </p>
+    <br />
+
+    <span class="style2">
+      <p>这是h3上面的p</p>
+      <h3>这是h3</h3>
+      <p>这是h3下面的p</p>
+      <!-- 只有h3下面的可以显示 -->
+    </span>
+
+    <h3 id="element">这是伪类选择器实现的悬停状态</h3>
+
+    <div class="block">这是块级元素</div>
+    <span class="inline">这是行内元素</span>
+    <img src="image/2.jpg" alt="这是图片" width="200" height="200" />
+    <img src="image/2.jpg" alt="这是图片" width="200" height="200" />
+    <hr>
+
+    <!-- 盒子模型 -->
+     <img src="image/2.jpg" alt="这是图片" class="boxDemo"/>
+     <div class="boxDemo">这是一个块级元素</div><br>
+
+     <!-- 浮动 -->
+      <div class="father1">
+        <p class="leftSon">浮动</p>
+        <p class="leftSon">浮动</p>
+        <p class="leftSon">浮动</p>
+        <p class="rightSon">浮动</p>
+        <p class="rightSon">浮动</p>
+        <p class="rightSon">浮动</p>
+      </div>
+
+      <h2>相对定位</h2>
+      <div class="box1">
+        <div class="box-normal"></div>
+        <div class="box-relative"></div>
+        <div class="box-normal"></div>
+      </div>
+
+      <!-- 绝对定位是相对于上一个已经定位的元素来定位的 -->
+      <h2>绝对定位</h2>
+      <div class="box2">
+        <div class="box-normal"></div>
+        <div class="box-absolute"></div>
+        <div class="box-normal"></div>
+      </div>
+
+      <!-- 固定定位是相对于浏览器窗口定位的,调整其他元素,不影响这个固定定位 -->
+      <h2>固定定位</h2>
+      <div>
+        <img src="/image/2.jpg" class="fixed-box">
+      </div>
+      <hr>
+
+      <!-- 事件处理 -->
+
+      <button onclick="alert('点击了')">这是一个点击事件按钮</button>
+      <!-- 聚焦和失焦事件 -->
+      <input type="text" onfocus="console.log('移动到按钮上了')" onblur="console.log('离开按钮了')">
+
+      <button onmouseenter="alert('移动到按钮上了')">这是一个鼠标悬停事件按钮</button>
+      <button onmouseleave="alert('离开按钮了')">这是一个鼠标离开事件按钮</button>
+
+      <!-- 把 <script src="test1.js"></script> 移到 </body> 前面,防止DOM 还没渲染出来时就执行 -->
+      <script src="test1.js"></script>
+  </body>
+</html>
